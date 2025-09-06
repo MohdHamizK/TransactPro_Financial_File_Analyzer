@@ -1,0 +1,11 @@
+transactionId,customerId,type,amount
+TX2011,23456,deposit,2750.3
+TX2012,34567,withdrawal,950
+TX2013,78901,deposit,1100.45
+TX2014,45678,withdrawal,1299.99
+TX2015,67890,deposit,3450.75
+TX2016,54321,deposit,800
+TX2017,23456,withdrawal,600.6
+TX2018,12345,deposit,999.99
+TX2019,34567,deposit,4050
+TX2020,45678,withdrawal,1250.25
