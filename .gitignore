@@ -1,0 +1,7 @@
+ECHO is on.
+*.class
+*.iml
+*.log
+.idea/
+sample1
+sample2
