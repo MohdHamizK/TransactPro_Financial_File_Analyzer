@@ -1,4 +1,12 @@
-# TransactPro Financial File Analyzer
+<div align="center">
+  <br />
+    <a href="https://www.linkedin.com/in/mohammedhamizk" target="_blank">
+      <img src="https://github.com/MohdHamizK/TransactPro_Financial_File_Analyzer/main/TransactPro.png" alt="Project Banner">
+    </a>
+  <br />
+  <h3 align="center"># TransactPro Financial File Analyzer.</h3>
+</div>
+
 
 A command-line application designed to process financial transaction data from one or more CSV files **concurrently** and generate an analytical summary.
 
