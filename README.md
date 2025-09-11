@@ -1,10 +1,10 @@
 <div align="center">
   <br />
     <a href="https://www.linkedin.com/in/mohammedhamizk" target="_blank">
-      <img src="https://github.com/MohdHamizK/TransactPro_Financial_File_Analyzer/main/TransactPro.png" alt="Project Banner">
+      <img src="https://github.com/MohdHamizK/TransactPro_Financial_File_Analyzer/blob/main/TransactPro.png" alt="Project Banner">
     </a>
   <br />
-  <h3 align="center"># TransactPro Financial File Analyzer.</h3>
+  <h3 align="center">TransactPro Financial File Analyzer.</h3>
 </div>
 
 
